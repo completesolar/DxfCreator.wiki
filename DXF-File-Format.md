@@ -55,8 +55,8 @@ DxfCreator includes only the bare bones of the dxf file. AutoCAD includes a lot 
 
 Things of note:
 * Classes section and Thumbnailimage section are completely removed.
-* Most of the data in the Header section and Objects section are also removed.
-* Most of the Tables section would have been removed, except that seemed to cause issues.
+* Most of the data in the Header section and Objects section is also removed.
+* Most of the Tables section would have been removed, except that it seemed to cause issues.
 
     
     
