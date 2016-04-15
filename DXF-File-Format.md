@@ -20,7 +20,8 @@ Here's an example object (it won't actually work):
     3.0      // The y-value
 
 ## Sections of a DXF File:
-Excerpt from the Reference Guide (Note that DxfCreator excludes the Classes and Thumbnailimage sections completely): 
+Excerpt from the Reference Guide:  
+(note that DxfCreator excludes the Classes and Thumbnailimage sections completely)
 
 > The overall organization of a DXF file is as follows:  
 * HEADER section. Contains general information about the drawing. It consists
