@@ -1,4 +1,0 @@
-Hello
-My
-Friends!
-Testing
