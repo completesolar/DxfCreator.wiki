@@ -29,4 +29,17 @@
 - Create blocks
 - Import existing block libraries
 - Insert blocks throughout the drawing
-- Control scale and rotation of inserted blocks 
+- Control scale and rotation of inserted blocks
+
+**What cam't it do**
+- Draw in the model space
+- Draw in 3D
+- Make use of layers
+- Draw ellipses or curves (except circles)
+- Change fonts (only Arial and architectural font)
+- Fill circles (only polygons and rectangles)
+- Some block library files may not work depending on the shapes used
+- Modify existing drawings
+- Use hexadecimal colors (only the 265 index colors defined in AutoCAD)
+- Add dimension lines
+- Change the units (all units are in inches)
