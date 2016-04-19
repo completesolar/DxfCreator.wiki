@@ -31,7 +31,7 @@
 - Insert blocks throughout the drawing
 - Control scale and rotation of inserted blocks
 
-**What cam't it do**
+**What can't it do**
 - Draw in the model space
 - Draw in 3D
 - Make use of layers
