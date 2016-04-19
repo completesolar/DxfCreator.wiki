@@ -11,7 +11,7 @@ We separated them into two so that the Drawings you define could in the future b
 The first thing to do is always add a page. If you try to open a DxfCreator drawing with no pages in AutoCAD, it crashes.
 
     $drawing = new Drawing();
-    $page1 = $drawing->addPage("My First Page"); // $page1 becomes a pointer used to add shapes
+    $page1 = $drawing->addPage("My First Page"); // $page1 becomes a pointer for adding shapes
 
 The following two commands are functionally identical, and will add the text "Hello World" to "My First Page" at point (0.0, 0.0) with a height of 0.2 inches:
 
@@ -20,7 +20,8 @@ The following two commands are functionally identical, and will add the text "He
 
 Just like when we added a page to the drawing, when objects are added to a page, a pointer to the object is returned and can be used to create blocks, or cut holes in fills. Usually we'll just ignore it, but here's an example:
  
-    $helloWorldText = $drawing->drawText($page1, "Hello world", 0.0, 0.0, 0.2);   // Capturing the object pointer
+    // Capturing the object pointer
+    $helloWorldText = $drawing->drawText($page1, "Hello world", 0.0, 0.0, 0.2);   
 
 Any time you create a new object or page, you can modify the properties by passing in an array of options. The available options change depending on the shape, and a documented list can be found here **<= ADD LINK HERE**. 
 
