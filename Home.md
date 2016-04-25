@@ -1,3 +1,5 @@
 Welcome to the DxfCreator wiki!
 
-This package allows PHP programs to dynamically create .dxf files (ie. CAD drawings). The package is intended for creating multi-page design documents to eventually be printed. The documents might include tables, text, images, and simple 2D vector drawings. The .dxf files are compatible with AutoCAD, and the package was tested with AutoCAD LT 2016. This package is NOT designed to work with the Model Space, or to create complex models. Think paper. It's mainly for making layouts.
+DxfCreator lets you dynamically create CAD drawings for AutoCAD and perhaps other programs.  
+You can work with layouts, layers, viewports, blocks, basic shapes, text, and import images and pdf files. There are no 3D capabilities, and many other AutoCAD features are not present. DxfCreator's specialty is to allow you to mass produce designs using the data in your database.  
+Tested with AutoCAD LT 2016.
