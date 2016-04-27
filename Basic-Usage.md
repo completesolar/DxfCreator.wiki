@@ -10,7 +10,7 @@ We separated them into two so that the Drawings you define could in the future b
 
 ####Define your drawing
 
-The Drawing class contains a number of useful methods for adding objects to your drawing. For example, to draw a 2" x 3" rectangle in the model space at the origin, you would write this:
+The [Drawing](Drawing-Class) class contains a number of useful methods for adding objects to your drawing. For example, to draw a 2" x 3" rectangle in the model space at the origin, you would write this:
 
     $drawing = new Drawing();
     $drawing->drawRectangle("model", 0, 0, 2, 3);
@@ -38,7 +38,7 @@ Here is an example using the options:
 We've changed the dimensions of our page, and "Hello World" will be red, centered over top of a green circle with a radius of 2.0 inches.
 
 ####Save to DXF
-Now use the DxfConverter object to save the Drawing as a .dxf file.
+Now use the [DxfConverter](DxfConverter-Class) object to save the Drawing as a .dxf file.
 
     $dxf = new DxfConverter($drawing);
     $dxf->save('C:\myFirstDxf.dxf');
