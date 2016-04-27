@@ -4,7 +4,7 @@
 **Define Layers**
 - Control default line color, line type, and thickness
 
-**Add objects** to layouts:
+**Add objects** to model space and layouts:
 - Viewports
 - Rectangles
 - Lines
