@@ -5,8 +5,8 @@ Using DxfCreator is designed to be as easy as possible.
 You'll need two classes: Drawing and DxfConverter.  
 We separated them into two so that the Drawings you define could in the future be converted into different formats as well.
 
-    use DxfCreator\Drawing;
-    use DxfCreator\DxfConverter;
+    use DxfCreator\Drawing\Drawing;
+    use DxfCreator\Dxf\DxfConverter;
 
 The first thing to do is always add a page.
 
