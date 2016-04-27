@@ -1,5 +1,3 @@
-##Here's the list of current features:
-
 **Add layouts** (pages)
 - Control page dimensions, margins, and name
 
