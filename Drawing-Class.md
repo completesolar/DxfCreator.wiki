@@ -33,7 +33,7 @@ The **Drawing** class is the principle object in the DxfCreator library, and rep
 
 You can modify the public properties of the Drawing class directly if you want, but you don't need to. Just use the methods provided to build up your drawings.
 
-All the methods that add objects to your drawing return an integer. For instance, [addPage](#addpage) returns the index of the new page in the `$drawing->pages` array. It is used to add objects to that page (see [basic usage](1.2-...-Basic-Usage)). The other methods return the index of the new object in that specific page's Page->content array. Usually these indices can be ignored. They are only used if you want to [define a custom block](#defineblock), or fill in the area between two shapes (ie. such as a square with a hole in it). See [cutouts](#cutouts) for more details on that. 
+All the methods that add objects to your drawing return an integer. For instance, [addPage](#addpage) returns the index of the new page in the `$drawing->pages` array. It is used to add objects to that page (see [basic usage](Basic-Usage)). The other methods return the index of the new object in that specific page's Page->content array. Usually these indices can be ignored. They are only used if you want to [define a custom block](#defineblock), or fill in the area between two shapes (ie. such as a square with a hole in it). See [cutouts](Options/#cutouts) for more details on that. 
 
 ####Methods
 _null_ <a name="construct">**__construct**</a>()
