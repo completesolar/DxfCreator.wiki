@@ -62,56 +62,56 @@ _null_ <a name="defineblock">**defineBlock**</a>(_string_ $name, _array_ $shapes
 _null_ <a name="definelayer">**defineLayer**</a>(_string_ $name[, _array_ $options])  
 - See [Layer](#layer) for more details.  
 - Options:  
-  - [lineColor](#linecolor)  
-  - [lineType](#linetype)  
-  - [lineWeight](#lineweight)  
+  - [lineColor](Options#linecolor)  
+  - [lineType](Options#linetype)  
+  - [lineWeight](Options#lineweight)  
 
 _int_ <a name="drawcircle">**drawCircle**</a>(_int_ $page, _number_ $radius, _number_ $x, _number_ $y [, _array_ $options])  
 - (x, y) is the center of the circle.  
 - Options:  
-  - [layer](#layername)  
-  - [lineColor](#linecolor)  
-  - [lineType](#linetype)  
-  - [lineWeight](#lineweight)  
+  - [layer](Options#layer)  
+  - [lineColor](Options#linecolor)  
+  - [lineType](Options#linetype)  
+  - [lineWeight](Options#lineweight)  
 
 _int_ <a name="drawline">**drawLine**</a>(_int_ $page, _number_ $x1, _number_ $y1, _number_ $x2, _number_ $y2 [, _array_ $options])  
 - (x1, y1) is the beginning, and (x2, y2) is the end. The orientation doesn't matter.
 - This method just creates an open polygon with one line segment.
 - To draw a polyline (multiple connected lines), use [drawPolygon](#drawpolygon) with option ["closed" => false].  
 - Options:  
-  - [layer](#layername)  
-  - [lineColor](#linecolor)  
-  - [lineType](#linetype)  
-  - [lineWeight](#lineweight)  
+  - [layer](Options#layer)  
+  - [lineColor](Options#linecolor)  
+  - [lineType](Options#linetype)  
+  - [lineWeight](Options#lineweight)  
 
 _int_ <a name="drawmtext">**drawMText**</a>(_int_ $page, _string_ $text, _number_ $x, _number_ $y, _number_ $lineHeight [, _number_ $width [, _array_ $options]])  
 - This is paragraph text, but can be used as single-line as well. Most of the time this is the preferred text option.
 - You can specify a width to have the text automatically wrap.  
 - Options:  
-  - [alignment](#alignment)
-  - [bold](#bold)
-  - [font](#font)
-  - [italic](#italic)
-  - [layer](#layername)  
-  - [lineColor](#linecolor)  
-  - [lineType](#linetype)  
-  - [lineWeight](#lineweight) 
-  - [underline](#underline)
+  - [alignment](Options#alignment)
+  - [bold](Options#bold)
+  - [font](Options#font)
+  - [italic](Options#italic)
+  - [layer](Options#layer)  
+  - [lineColor](Options#linecolor)  
+  - [lineType](Options#linetype)  
+  - [lineWeight](Options#lineweight) 
+  - [underline](Options#underline)
 
 _int_ <a name="drawpolygon">**drawPolygon**</a>(_int_ $page, _array_ $points [, _array_ $options])  
 - Each element in the points array should be an array of [0 => x, 1 => y]. They should be in connecting order.
 - There is no need to include the first point again at the end. By default the polygon will close itself.  
 - Options:  
-  - [closed](#closed)
-  - [cutouts](#cutouts)
-  - [fillColor](#fillcolor)
-  - [fillScale](#fillscale)
-  - [fillType](#filltype)
-  - [fillWeight](#fillweight)
-  - [layer](#layeroption)  
+  - [closed](Options#closed)
+  - [cutouts](Options#cutouts)
+  - [fillColor](Options#fillcolor)
+  - [fillScale](Options#fillscale)
+  - [fillType](Options#filltype)
+  - [fillWeight](Options#fillweight)
+  - [layer](Options#layer)  
   - [lineColor](#linecolor)  
-  - [lineType](#linetype)  
-  - [lineWeight](#lineweight)   
+  - [lineType](Options#linetype)  
+  - [lineWeight](Options#lineweight)   
 
 _int_ <a name="drawrectangle">**drawRectangle**</a>(_int_ $page, _number_ $x1, _number_ $y1, _number_ $x2, _number_ $y2 [, _array_ $options])  
 - This method is provided as a convenience, as it just creates a Polygon object.  
@@ -121,12 +121,12 @@ _int_ <a name="drawrectangle">**drawRectangle**</a>(_int_ $page, _number_ $x1, _
 _int_ <a name="drawtext">**drawText**</a>(_int_ $page, _string_ $text, _number_ $x, _number_ $y, _number_ $lineHeight [, _array_ $options])  
 - This is single-line text, and doesn't have many formatting features. Most of the time [drawMText](#drawmtext) is a better option.  
 - Options:  
-  - [alignment](#alignment)
-  - [angle](#angle)
-  - [layer](#layername)  
-  - [lineColor](#linecolor)  
-  - [lineType](#linetype)  
-  - [lineWeight](#lineweight)
+  - [alignment](Options#alignment)
+  - [angle](Options#angle)
+  - [layer](Options#layer)  
+  - [lineColor](Options#linecolor)  
+  - [lineType](Options#linetype)  
+  - [lineWeight](Options#lineweight)
 
 _int_ <a name="drawviewport">**drawViewport**</a>(_int_ $page, _number_ $x1, _number_ $y1, _number_ $x2, _number_ $y2, _number_ $viewCenterX, _number_ $viewCenterY, _number_ $viewHeight[, _array_ $frozenLayers[, _int_ $layer]])  
 - (x1, y1) is one corner of the viewport in paper space, and (x2, y2) is the opposite corner.  
@@ -140,8 +140,8 @@ _int_ <a name="insertblock">**insertBlock**</a>(_int_ $page, _string_ $name, _nu
 - The name must be the exact name of the block.
 - (x, y) will be the position of whatever basepoint is defined for the block.  
 - Options:  
-  - [angle](#angle)
-  - [layer](#layername)  
+  - [angle](Options#angle)
+  - [layer](Options#layer)  
 
 _null_ <a name="insertblockdefinitionfile">**insertBlockDefinitionFile**</a>(_string_ $filepath [, _array_ $names])   
 - To use this, just save an AutoCAD file as .dxf. Then when you import it, you will have access to any block defined inside.  
@@ -151,15 +151,15 @@ _null_ <a name="insertblockdefinitionfile">**insertBlockDefinitionFile**</a>(_st
 _int_ <a name="insertimage">**insertImage**</a>(_int_ $page, _string_ $filepath, _number_ $x, _number_ $y, _number_ $width [, _array_ $options])  
 - In contrast to how Pdfs work, with images you need to specify a width, and it will scale automatically.  
 - Options:  
-  - [angle](#angle)
-  - [layer](#layername) 
-  - [rotationPoint](#rotationPoint)  
+  - [angle](Options#angle)
+  - [layer](Options#layer) 
+  - [rotationPoint](Options#rotationpoint)  
 
 _int_ <a name="insertpdf">**insertPdf**</a>(_int_ $page, _string_ $filepath, _int_ $pdfPage, _number_ $x, _number_ $y, _number_ $scale [, _array_ $options])  
 - pdfPage is the page number of the Pdf file that you want to import. Multiple pages must be imported separately.
 - If you want the Pdf to be a specific size in the drawing, you will need to figure out the original size of the Pdf, and scale it appropriately.  
 - Options:  
-  - [layer](#layername)
+  - [layer](Options#layer)
 
 ---
 #####BlockDefinitionFile  
