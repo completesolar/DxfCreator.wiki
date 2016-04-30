@@ -39,9 +39,9 @@
 - Draw in 3D
 - Draw ellipses or curves (except circles)
 - Fill circles (only polygons and rectangles)
-- Some block library files may not work depending on the shapes used
+- Some block library files may not work properly depending on the shapes used
 - Modify existing drawings
 - Use hexadecimal colors (only the 265 index colors defined in AutoCAD)
-- Add dimension lines
-- Change the units (all units are in inches)
+- Draw dimension lines
+- Change units (all units are in inches)
 - Change the front-back order of objects (objects appear in the order they are defined)
